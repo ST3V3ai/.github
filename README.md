@@ -39,8 +39,14 @@ An intelligent prompt improvement tool that helps users craft better prompts for
 #### [Claude Code Marketplace](https://github.com/ST3V3ai/cc-marketplace)
 **Marketplace catalog for Claude Code plugins**
 
-A centralized catalog system for discovering and managing Claude Code plugins, making it easy to extend Claude Code functionality.
+A centralized catalog system for discovering and managing Claude Code plugins, making it easy to extend Claude Code functionality. Features include:
+- Centralized plugin registry
+- Easy plugin discovery and installation
+- Plugin metadata and documentation
+- Integration with Claude Code via `/plugin marketplace add`
+- Community-driven plugin ecosystem
 
+**Tech Stack:** Claude Code Plugin System  
 **Use Case:** Plugin discovery and management for Claude Code ecosystem
 
 ### Infrastructure & Monitoring
@@ -115,7 +121,7 @@ Our projects leverage a diverse range of modern technologies:
 
 ## 📊 Organization Stats
 
-- **Total Repositories:** 7
+- **Total Repositories:** 7 (6 active projects + 1 organization repository)
 - **Primary Languages:** JavaScript, TypeScript, Go, Dart
 - **Active Development:** All projects actively maintained
 - **License:** MIT (most projects)
